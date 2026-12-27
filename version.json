@@ -1,0 +1,12 @@
+{
+  "versionCode": 23,
+  "versionName": "1.23",
+  "notes": "بخش بروزرسانی خودکار اضافه شد.\nتخته نرد سه‌بعدی و موسیقی ایرانی.",
+  "size": 10404952,
+  "sha256": "e5f5f49ff7b2fbf46211c00178b47347ee278f1920df46d0da42fe3643decf2a",
+  "apk": [
+    "https://raw.githubusercontent.com/ZiGi4925/cafepasur-updates/main/CafePasur.apk",
+    "https://cafepasur-updates.pages.dev/CafePasur.apk",
+    "https://cdn.jsdelivr.net/gh/ZiGi4925/cafepasur-updates@main/CafePasur.apk"
+  ]
+}

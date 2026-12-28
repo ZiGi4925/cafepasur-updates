@@ -1,5 +1,5 @@
 {
-  "servers": ["ws://nl-ams01.altare.global:27832/ws"],
+  "servers": ["ws://nl-ams01.altare.global:27832/ws", "wss://cafepasur.onrender.com/ws"],
   "minProto": 1,
   "msg": ""
 }

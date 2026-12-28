@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.24",
-  "notes": "لوگوهای تازه برای دوز، شطرنج و تخته نرد\nموسیقی یلدا: سنتور «رنگ فرح‌انگیز»",
-  "size": 10646616,
-  "sha256": "2f9db9fae4e5473ba4c1d8a126e33c2eb325b69f7b7e68746a70cb0adde6fbf2",
+  "versionCode": 25,
+  "versionName": "1.25",
+  "notes": "• بازی آنلاین: چهار برگ، حکم ۲ و ۴ نفره، دوز، شطرنج و تخته نرد با بازیکن‌های واقعی از هرجا\n• بازی سریع با جای‌گزینی ربات، یا اتاق خصوصی با کد\n• برگشت خودکار بعد از قطع شدن اینترنت\n• باخت در بازی‌های شبکه‌ای هم ستاره کم می‌کنه",
+  "size": 10679384,
+  "sha256": "f53ff58a0cd0fca876154ca8aa8194fda4d50f327f9bc34fc9e12fb7b790448b",
   "apk": [
     "https://raw.githubusercontent.com/ZiGi4925/cafepasur-updates/main/CafePasur.apk",
     "https://cafepasur-updates.pages.dev/CafePasur.apk",

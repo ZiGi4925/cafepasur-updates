@@ -1,0 +1,5 @@
+{
+  "servers": ["ws://nl-ams01.altare.global:27832/ws"],
+  "minProto": 1,
+  "msg": ""
+}
